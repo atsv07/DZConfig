@@ -1,0 +1,8 @@
+HOST: localhost
+PORT: 8080
+TIMEOUT: 30
+RETRYDELAY: 29
+ENDPOINTS:
+- localhost
+- 8081
+- health
